@@ -1,12 +1,21 @@
-const Footer = () => {
+import React from 'react';
+import { motion } from 'framer-motion';
+
+const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#112240] text-center py-6 mt-auto text-gray-400">
-      <p className="text-sm">
-        © {new Date().getFullYear()} Naveen Raja • 
-        <a href="mailto:naveentr016@gmail.com" className="text-green-400 ml-1 hover:underline">Email</a> • 
-        <a href="https://www.linkedin.com/in/naveen-raja-b0592a15" target="_blank" rel="noreferrer" className="text-green-400 ml-1 hover:underline">LinkedIn</a>
-      </p>
-    </footer>
+    <motion.footer
+      className="py-8 px-6 border-t border-gray-700"
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
+      viewport={{ once: true }}
+      transition={{ duration: 1 }}
+    >
+      <div className="max-w-6xl mx-auto text-center">
+        <p className="text-gray-300 text-sm">
+          Built with React, Framer Motion & Tailwind CSS. © 2024 Naveen Raja
+        </p>
+      </div>
+    </motion.footer>
   );
 };
 
