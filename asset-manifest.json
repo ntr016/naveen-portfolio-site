@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/naveen-portfolio-site/static/css/main.b71405bb.css",
+    "main.js": "/naveen-portfolio-site/static/js/main.ea3977a9.js",
+    "static/js/453.bce02280.chunk.js": "/naveen-portfolio-site/static/js/453.bce02280.chunk.js",
+    "index.html": "/naveen-portfolio-site/index.html",
+    "main.b71405bb.css.map": "/naveen-portfolio-site/static/css/main.b71405bb.css.map",
+    "main.ea3977a9.js.map": "/naveen-portfolio-site/static/js/main.ea3977a9.js.map",
+    "453.bce02280.chunk.js.map": "/naveen-portfolio-site/static/js/453.bce02280.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b71405bb.css",
+    "static/js/main.ea3977a9.js"
+  ]
+}
